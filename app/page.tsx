@@ -94,6 +94,7 @@ export default function Home() {
         <nav aria-label="Main navigation">
           <a href="#story">STORY</a>
           <a href="#trailer">TRAILER</a>
+          <a href="#play">PLAY</a>
           <a href="#gallery">GALLERY</a>
           <a href="#creators">CREATORS</a>
         </nav>
@@ -167,6 +168,47 @@ export default function Home() {
               <div className="signal" aria-hidden="true" />
             </article>
           ))}
+        </div>
+      </section>
+
+      <section className="play-section" id="play">
+        <div className="play-intro">
+          <p className="eyebrow red">ENTER THE SCHOOL</p>
+          <h2>Choose how<br />you remember.</h2>
+          <p>Download the complete Windows build or enter the nightmare instantly in your browser.</p>
+        </div>
+        <div className="play-options">
+          <article className="play-card download-card">
+            <span className="play-number">01 / WINDOWS BUILD</span>
+            <div>
+              <p className="play-kicker">FULL GAME PACKAGE</p>
+              <h3>EXE</h3>
+              <p>Download the complete Windows game folder as a ZIP archive. Extract it, then launch <strong>My project (1).exe</strong>.</p>
+            </div>
+            <a
+              className="play-action"
+              href="https://github.com/August12061128/humming-bird-game/releases/download/windows-build-v1/Humming-Bird-Windows.zip"
+              download
+            >
+              DOWNLOAD EXE <span>↓</span>
+            </a>
+          </article>
+          <article className="play-card web-card">
+            <span className="play-number">02 / WEB BUILD</span>
+            <div>
+              <p className="play-kicker">UNITY PLAY</p>
+              <h3>HTML</h3>
+              <p>Play Humming Bird online with no installation. A modern desktop browser is recommended.</p>
+            </div>
+            <a
+              className="play-action"
+              href="https://play.unity.com/en/games/cc13c10f-ec5f-4f36-9d5b-4d74f5867364/hummingbird"
+              target="_blank"
+              rel="noreferrer"
+            >
+              PLAY HTML VERSION <span>↗</span>
+            </a>
+          </article>
         </div>
       </section>
 
