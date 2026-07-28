@@ -11,11 +11,11 @@ W, H, FPS = 1280, 720, 24
 SECONDS_PER_SCENE = 3
 
 SCENES = [
-    ("mirror.png", "你在镜中看见了谁？", "MEMORY MIRROR"),
-    ("classroom.png", "高考结束了。高三，却没有结束。", "THE LAST EXAM"),
-    ("hallway.png", "七层教学楼，没有出口。", "7F / NO EXIT"),
-    ("diary.png", "找回散落的记忆。", "XU YUAN'S DIARY"),
-    ("scare.png", "在铃响之前，逃出去。", "ESCAPE BEFORE THE BELL"),
+    ("mirror.png", "WHO DO YOU SEE IN THE MIRROR?", "MEMORY MIRROR"),
+    ("classroom.png", "THE FINAL EXAM IS OVER. SENIOR YEAR IS NOT.", "THE LAST EXAM"),
+    ("hallway.png", "SEVEN FLOORS. NO WAY OUT.", "7F / NO EXIT"),
+    ("diary.png", "RECOVER THE MEMORIES YOU LEFT BEHIND.", "XU YUAN'S DIARY"),
+    ("scare.png", "ESCAPE BEFORE THE BELL RINGS.", "ESCAPE BEFORE THE BELL"),
 ]
 
 

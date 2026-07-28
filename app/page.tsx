@@ -1,53 +1,53 @@
 const shots = [
   {
     src: "./media/classroom.png",
-    alt: "昏暗教室内，学生们背对镜头坐着考试",
-    label: "01 / 教室",
-    caption: "钟声停了，考试却没有结束。",
+    alt: "Students sit an exam in a dimly lit classroom",
+    label: "01 / CLASSROOM",
+    caption: "The bell stopped. The exam did not.",
     className: "shot-wide",
   },
   {
     src: "./media/hallway.png",
-    alt: "七楼教学楼走廊",
-    label: "02 / 七楼",
-    caption: "七层教学楼，每一层都藏着一段被压抑的记忆。",
+    alt: "The seventh-floor corridor of the school",
+    label: "02 / SEVENTH FLOOR",
+    caption: "Seven floors. Each one holds a memory that was forced into silence.",
     className: "shot-pano",
   },
   {
     src: "./media/restroom.png",
-    alt: "昏暗的学校男洗手间",
-    label: "03 / 洗手间",
-    caption: "躲进房间，不代表已经安全。",
+    alt: "A dark school restroom",
+    label: "03 / RESTROOM",
+    caption: "Hiding in a room does not mean you are safe.",
     className: "shot-wide",
   },
   {
     src: "./media/diary.png",
-    alt: "写着许愿日记的旧笔记本封面",
-    label: "04 / 许愿日记",
-    caption: "散落的日记，正在把你带回真相。",
+    alt: "The worn cover of Xu Yuan's diary",
+    label: "04 / XU YUAN'S DIARY",
+    caption: "Scattered entries are leading you back to the truth.",
     className: "shot-tall",
   },
 ];
 
 const chapters = [
-  ["探索", "穿行于七层教学楼，在教室、办公室与走廊中寻找线索。"],
-  ["判断", "分辨规则与谎言。每一次选择都会改变你理解这场噩梦的方式。"],
-  ["逃离", "在铃声再次响起之前，直面追逐你的执念与过去。"],
+  ["EXPLORE", "Cross seven floors of classrooms, offices, and corridors in search of clues."],
+  ["DECIDE", "Separate rules from lies. Every choice changes how you understand this nightmare."],
+  ["ESCAPE", "Before the bell rings again, face the obsession and the past that are hunting you."],
 ];
 
 export default function Home() {
   return (
     <main>
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Humming Bird 首页">
+        <a className="brand" href="#top" aria-label="Humming Bird home">
           <span className="brand-mark">HB</span>
           <span>HUMMING BIRD</span>
         </a>
-        <nav aria-label="主导航">
-          <a href="#story">故事</a>
-          <a href="#trailer">预告</a>
-          <a href="#gallery">画面</a>
-          <a href="#creators">制作</a>
+        <nav aria-label="Main navigation">
+          <a href="#story">STORY</a>
+          <a href="#trailer">TRAILER</a>
+          <a href="#gallery">GALLERY</a>
+          <a href="#creators">CREATORS</a>
         </nav>
         <span className="status"><i /> 2026 · IN DEVELOPMENT</span>
       </header>
@@ -60,15 +60,15 @@ export default function Home() {
             <span className="title-blue">HUMMING</span>
             <span className="title-red">BIRD</span>
           </h1>
-          <p className="hero-cn">蜂鸟</p>
-          <p className="tagline">高考结束了。<br />高三，却没有结束。</p>
+          <p className="hero-cn">MEMORY · MIRROR · IDENTITY</p>
+          <p className="tagline">The final exam is over.<br />Senior year is not.</p>
           <div className="hero-actions">
-            <a className="primary-action" href="#trailer"><span>▶</span> 观看引入影像</a>
-            <a className="text-action" href="#story">进入记忆 <span>↓</span></a>
+            <a className="primary-action" href="#trailer"><span>▶</span> WATCH THE INTRO</a>
+            <a className="text-action" href="#story">ENTER THE MEMORY <span>↓</span></a>
           </div>
         </div>
         <div className="hero-poster">
-          <img src="./media/poster.png" alt="Humming Bird 游戏海报，红蓝故障风格的校门与蜂鸟意象" />
+          <img src="./media/poster.png" alt="Humming Bird game poster with a school gate and hummingbirds in red-and-blue glitch art" />
           <div className="poster-stamp">CASE FILE<br /><b>07—16</b></div>
         </div>
         <div className="scroll-cue">SCROLL TO REMEMBER <span>↓</span></div>
@@ -77,13 +77,13 @@ export default function Home() {
       <section className="manifesto" id="story">
         <div className="section-index">01 — THE LOOP</div>
         <div className="story-lead">
-          <p className="eyebrow red">故事简介 / STORY</p>
-          <h2>当最后一场考试结束，<br />你却在<span>铃响之前</span>醒来。</h2>
+          <p className="eyebrow red">STORY</p>
+          <h2>The last exam is over.<br />You wake up <span>before the bell.</span></h2>
         </div>
         <div className="story-body">
-          <p>主角许愿从一场熟悉的课堂中醒来。黑板、课桌、走廊，一切都像记忆中的学校——唯独没有出口。</p>
-          <p>这是一座由焦虑、规则与执念构成的七层教学楼。收集散落的书本与日记，破解教室里的规则，在教导主任与未知追逐者的注视下，一层层找回被自己遗忘的过去。</p>
-          <blockquote>“蜂鸟飞得再快，也逃不过镜中的自己。”</blockquote>
+          <p>Xu Yuan wakes in a classroom she knows too well. The blackboard, the desks, the corridor—everything looks like the school in her memory, except there is no way out.</p>
+          <p>This seven-storey school was built from anxiety, rules, and obsession. Gather scattered books and diary pages, decipher the rules hidden in each classroom, and recover the past you chose to forget while the discipline director and something unknown watch from the dark.</p>
+          <blockquote>“No matter how fast the hummingbird flies, it cannot escape the self in the mirror.”</blockquote>
         </div>
       </section>
 
@@ -91,15 +91,15 @@ export default function Home() {
         <div className="section-head">
           <div>
             <p className="eyebrow">INTRODUCTION VIDEO</p>
-            <h2>记忆开始回放</h2>
+            <h2>The memory begins to play</h2>
           </div>
-          <p className="section-note">建议佩戴耳机<br />NO SIGNAL / 00:28</p>
+          <p className="section-note">HEADPHONES RECOMMENDED<br />NO SIGNAL / 00:15</p>
         </div>
         <div className="video-frame">
           <div className="video-corners" />
-          <video controls preload="metadata" poster="./media/mirror.png" aria-label="Humming Bird 游戏引入视频">
+          <video controls preload="metadata" poster="./media/mirror.png" aria-label="Humming Bird game introduction video">
             <source src="./media/humming-bird-intro.mp4" type="video/mp4" />
-            你的浏览器暂不支持视频播放。
+            Your browser does not support video playback.
           </video>
           <div className="rec">● REC</div>
           <div className="camera-id">CAM 07 / MEMORY MIRROR</div>
@@ -108,8 +108,8 @@ export default function Home() {
 
       <section className="pillars" aria-labelledby="gameplay-title">
         <div className="section-index">02 — HOW TO SURVIVE</div>
-        <p className="eyebrow red">游戏内容 / GAMEPLAY</p>
-        <h2 id="gameplay-title">探索 · 判断 · 逃离</h2>
+        <p className="eyebrow red">GAMEPLAY</p>
+        <h2 id="gameplay-title">Explore · Decide · Escape</h2>
         <div className="pillar-grid">
           {chapters.map(([title, copy], index) => (
             <article key={title}>
@@ -126,7 +126,7 @@ export default function Home() {
         <div className="section-head">
           <div>
             <p className="eyebrow">ARCHIVE / SCREENSHOTS</p>
-            <h2>校内影像档案</h2>
+            <h2>Recovered school footage</h2>
           </div>
           <p className="section-note">FOUND FOOTAGE<br />4 FILES RECOVERED</p>
         </div>
@@ -148,20 +148,16 @@ export default function Home() {
 
       <section className="creators" id="creators">
         <div className="creator-image">
-          <img src="./media/mirror.png" alt="主角面对镜子中的自己与蜂鸟" loading="lazy" />
+          <img src="./media/mirror.png" alt="The protagonist faces their reflection and a hummingbird in the mirror" loading="lazy" />
         </div>
         <div className="creator-copy">
-          <p className="eyebrow red">03 — THE MAKERS</p>
+          <p className="eyebrow red">03 — THE CREATORS</p>
           <h2>OK-La</h2>
-          <p className="creator-intro">一支从校园记忆、规则怪谈与心理惊悚中寻找叙事边界的独立游戏小组。</p>
-          <div className="credits">
+          <p className="creator-intro">An independent game team exploring the narrative boundaries between school memories, rule-based horror, and psychological fear.</p>
+          <div className="credits credits-unified">
             <div>
-              <span>制作人 / 游戏设计</span>
-              <strong>ZOU HUISIYU</strong>
-            </div>
-            <div>
-              <span>美术 / 技术实现</span>
-              <strong>ZHANG YUE</strong>
+              <span>CREATED BY</span>
+              <strong>ZOU HUISIYU &amp; ZHANG YUE</strong>
             </div>
           </div>
           <div className="workshop">
@@ -175,8 +171,8 @@ export default function Home() {
         <div className="footer-bird">H<span>U</span>MMING BIRD</div>
         <p>HAS IT BROUGHT MY LIFE BACK?</p>
         <div className="footer-bottom">
-          <span>© 2026 OK-LA TEAM</span>
-          <a href="#top">返回顶部 ↑</a>
+          <span>© 2026 ZOU HUISIYU &amp; ZHANG YUE</span>
+          <a href="#top">BACK TO TOP ↑</a>
         </div>
       </footer>
     </main>
