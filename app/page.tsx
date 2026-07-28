@@ -1,27 +1,27 @@
 const shots = [
   {
-    src: "/media/classroom.png",
+    src: "./media/classroom.png",
     alt: "昏暗教室内，学生们背对镜头坐着考试",
     label: "01 / 教室",
     caption: "钟声停了，考试却没有结束。",
     className: "shot-wide",
   },
   {
-    src: "/media/hallway.png",
+    src: "./media/hallway.png",
     alt: "七楼教学楼走廊",
     label: "02 / 七楼",
     caption: "七层教学楼，每一层都藏着一段被压抑的记忆。",
     className: "shot-pano",
   },
   {
-    src: "/media/restroom.png",
+    src: "./media/restroom.png",
     alt: "昏暗的学校男洗手间",
     label: "03 / 洗手间",
     caption: "躲进房间，不代表已经安全。",
     className: "shot-wide",
   },
   {
-    src: "/media/diary.png",
+    src: "./media/diary.png",
     alt: "写着许愿日记的旧笔记本封面",
     label: "04 / 许愿日记",
     caption: "散落的日记，正在把你带回真相。",
@@ -68,7 +68,7 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-poster">
-          <img src="/media/poster.png" alt="Humming Bird 游戏海报，红蓝故障风格的校门与蜂鸟意象" />
+          <img src="./media/poster.png" alt="Humming Bird 游戏海报，红蓝故障风格的校门与蜂鸟意象" />
           <div className="poster-stamp">CASE FILE<br /><b>07—16</b></div>
         </div>
         <div className="scroll-cue">SCROLL TO REMEMBER <span>↓</span></div>
@@ -97,8 +97,8 @@ export default function Home() {
         </div>
         <div className="video-frame">
           <div className="video-corners" />
-          <video controls preload="metadata" poster="/media/mirror.png" aria-label="Humming Bird 游戏引入视频">
-            <source src="/media/humming-bird-intro.mp4" type="video/mp4" />
+          <video controls preload="metadata" poster="./media/mirror.png" aria-label="Humming Bird 游戏引入视频">
+            <source src="./media/humming-bird-intro.mp4" type="video/mp4" />
             你的浏览器暂不支持视频播放。
           </video>
           <div className="rec">● REC</div>
@@ -148,7 +148,7 @@ export default function Home() {
 
       <section className="creators" id="creators">
         <div className="creator-image">
-          <img src="/media/mirror.png" alt="主角面对镜子中的自己与蜂鸟" loading="lazy" />
+          <img src="./media/mirror.png" alt="主角面对镜子中的自己与蜂鸟" loading="lazy" />
         </div>
         <div className="creator-copy">
           <p className="eyebrow red">03 — THE MAKERS</p>
