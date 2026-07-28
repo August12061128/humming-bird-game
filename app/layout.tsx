@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title,
     description,
     type: "website",
-    images: [{ url: new URL("og.png", base).toString(), width: 1732, height: 908, alt: "Humming Bird game social preview" }],
+    images: [{ url: new URL("og.png", base).toString(), width: 1717, height: 916, alt: "Humming Bird game social preview" }],
   },
   twitter: {
     card: "summary_large_image",

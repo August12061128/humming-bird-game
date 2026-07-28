@@ -27,6 +27,54 @@ const shots = [
     caption: "Scattered entries are leading you back to the truth.",
     className: "shot-tall",
   },
+  {
+    src: "./media/teachers-office.png",
+    alt: "Top-down view of the teachers' office from the game",
+    label: "05 / TEACHERS' OFFICE",
+    caption: "Every desk keeps a record. Every drawer keeps a secret.",
+    className: "shot-wide",
+  },
+  {
+    src: "./media/director-office.png",
+    alt: "Top-down view of the discipline director's office from the game",
+    label: "06 / DIRECTOR'S OFFICE",
+    caption: "The rules were written here. So were the punishments.",
+    className: "shot-wide",
+  },
+  {
+    src: "./media/carved-classroom.png",
+    alt: "A classroom with Roman numerals carved into its walls",
+    label: "07 / CARVED CLASSROOM",
+    caption: "The numbers on the wall are not decoration.",
+    className: "shot-wide",
+  },
+];
+
+const characters = [
+  {
+    src: "./media/student-sprite.png",
+    name: "THE STUDENT",
+    file: "SUBJECT / 01",
+    alt: "Pixel-art student character sprite from Humming Bird",
+  },
+  {
+    src: "./media/teacher-sprite.png",
+    name: "THE TEACHER",
+    file: "SUBJECT / 02",
+    alt: "Pixel-art teacher character sprite from Humming Bird",
+  },
+  {
+    src: "./media/headteacher-sprite.png",
+    name: "THE HEAD TEACHER",
+    file: "SUBJECT / 03",
+    alt: "Pixel-art head teacher character sprite from Humming Bird",
+  },
+  {
+    src: "./media/pursuer-sprite.png",
+    name: "THE PURSUER",
+    file: "SUBJECT / 04",
+    alt: "Pixel-art school bell pursuer character sprite from Humming Bird",
+  },
 ];
 
 const chapters = [
@@ -128,7 +176,7 @@ export default function Home() {
             <p className="eyebrow">ARCHIVE / SCREENSHOTS</p>
             <h2>Recovered school footage</h2>
           </div>
-          <p className="section-note">FOUND FOOTAGE<br />4 FILES RECOVERED</p>
+          <p className="section-note">FOUND FOOTAGE<br />11 FILES RECOVERED</p>
         </div>
         <div className="gallery-grid">
           {shots.map((shot) => (
@@ -143,6 +191,29 @@ export default function Home() {
               </figcaption>
             </figure>
           ))}
+        </div>
+        <div className="character-archive">
+          <div className="character-heading">
+            <div>
+              <p className="eyebrow red">CHARACTER FILES</p>
+              <h3>Figures inside the memory</h3>
+            </div>
+            <p>ORIGINAL IN-GAME SPRITES<br />4 SUBJECTS IDENTIFIED</p>
+          </div>
+          <div className="character-grid">
+            {characters.map((character) => (
+              <figure className="character-card" key={character.name}>
+                <div className="character-sprite">
+                  <span className="character-code">{character.file}</span>
+                  <img src={character.src} alt={character.alt} loading="lazy" />
+                </div>
+                <figcaption>
+                  <span>{character.file}</span>
+                  <strong>{character.name}</strong>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </section>
 
