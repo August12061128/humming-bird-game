@@ -217,21 +217,6 @@ export default function Home() {
               PLAY HTML VERSION <span>↗</span>
             </a>
           </article>
-          <article className="play-card launcher-card">
-            <span className="play-number">03 / WEBSITE FILE</span>
-            <div>
-              <p className="play-kicker">ONE-CLICK LAUNCHER</p>
-              <h3>FILE</h3>
-              <p>Download a standalone HTML shortcut. Double-click the file after downloading to open this website automatically in your default browser.</p>
-            </div>
-            <a
-              className="play-action"
-              href="https://github.com/August12061128/humming-bird-game/releases/download/windows-build-v1/Humming-Bird-Website.html"
-              download
-            >
-              DOWNLOAD HTML <span>↓</span>
-            </a>
-          </article>
         </div>
       </section>
 
