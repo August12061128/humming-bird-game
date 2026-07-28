@@ -142,7 +142,7 @@ export default function Home() {
             <p className="eyebrow">INTRODUCTION VIDEO</p>
             <h2>The memory begins to play</h2>
           </div>
-          <p className="section-note">HEADPHONES RECOMMENDED<br />NO SIGNAL / 00:15</p>
+          <p className="section-note">HEADPHONES RECOMMENDED<br />NO SIGNAL / 01:27</p>
         </div>
         <div className="video-frame">
           <div className="video-corners" />
