@@ -182,7 +182,15 @@ export default function Home() {
             <span className="play-number">01 / WINDOWS BUILD</span>
             <div>
               <p className="play-kicker">FULL GAME PACKAGE</p>
-              <h3>EXE</h3>
+              <h3>
+                <a
+                  href="https://github.com/August12061128/humming-bird-game/releases/download/windows-build-v1/Humming-Bird-Windows.zip"
+                  download
+                  aria-label="Download the Humming Bird Windows EXE package"
+                >
+                  EXE
+                </a>
+              </h3>
               <p>Download the complete Windows game folder as a ZIP archive. Extract it, then launch <strong>My project (1).exe</strong>.</p>
             </div>
             <a
