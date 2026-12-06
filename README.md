@@ -1,98 +1,50 @@
-# vinext-starter
+# Humming Bird｜蜂鸟
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+**游戏官方网站 · Official website**  
+[https://august12061128.github.io/humming-bird-game/](https://august12061128.github.io/humming-bird-game/)
 
-## Prerequisites
+[中文版](#中文介绍) · [English](#english) · [在线试玩](https://play.unity.com/en/games/cc13c10f-ec5f-4f36-9d5b-4d74f5867364/hummingbird) · [下载 Windows 版](https://github.com/August12061128/humming-bird-game/releases/download/windows-build-v1/Humming-Bird-Windows.zip)
 
-- Node.js `>=22.13.0`
+[![Humming Bird 游戏海报](https://august12061128.github.io/humming-bird-game/media/poster.png)](https://august12061128.github.io/humming-bird-game/)
 
-## Quick Start
+## 中文介绍
+
+**最后一场考试已经结束。你却又在上课铃响前醒来。**
+
+《Humming Bird》是由 OK-La 制作的 2D 心理恐怖游戏。你在熟悉的教室里醒来，黑板、课桌和走廊都和记忆中一样，唯独找不到离开学校的路。七层教学楼里散落着书本和日记残页，教导主任在暗处巡视。还有另一个身影，也在注视着你。
+
+### 玩法
+
+- **探索校园**　穿过教室、办公室和走廊，寻找散落在七个楼层的线索。
+- **辨别规则**　对照日记与教室里的提示，判断哪些规则值得相信，哪些可能把你引向危险。
+- **逃离循环**　在铃声再次响起前，拼出被遗忘的往事，面对镜子里的自己。
+
+### 开始游戏
+
+| 版本 | 进入方式 |
+| --- | --- |
+| 网页版 | [打开 Unity Play](https://play.unity.com/en/games/cc13c10f-ec5f-4f36-9d5b-4d74f5867364/hummingbird)，推荐使用电脑浏览器。 |
+| Windows 版 | [下载完整压缩包](https://github.com/August12061128/humming-bird-game/releases/download/windows-build-v1/Humming-Bird-Windows.zip)，解压整个文件夹后运行 `My project (1).exe`。 |
+
+[观看介绍短片](https://august12061128.github.io/humming-bird-game/#trailer) · [浏览校园截图与角色美术](https://august12061128.github.io/humming-bird-game/#gallery) · [认识制作团队](https://august12061128.github.io/humming-bird-game/#creators)
+
+## English
+
+**The final exam is over. You wake up just before the bell.**
+
+Humming Bird is a 2D psychological horror game by OK-La. Xu Yuan wakes in a familiar classroom, but every way out of school seems to have disappeared. Somewhere in the corridors, the discipline director is watching. So is something else.
+
+Explore seven floors, collect scattered books and diary pages, and decide which classroom rules to trust. Before the bell rings again, piece together the memories Xu Yuan tried to leave behind.
+
+[Play in your browser](https://play.unity.com/en/games/cc13c10f-ec5f-4f36-9d5b-4d74f5867364/hummingbird) or [download the Windows build](https://github.com/August12061128/humming-bird-game/releases/download/windows-build-v1/Humming-Bird-Windows.zip). On Windows, extract the entire archive and launch `My project (1).exe` from the extracted folder.
+
+## 网站开发 · Website development
+
+本仓库包含游戏介绍网站的源码。使用 Node.js 22.13.0 或更高版本，在仓库根目录运行以下命令即可本地预览。
 
 ```bash
 npm install
 npm run dev
-npm run build
 ```
 
-This starter does not use `wrangler.jsonc`.
-
-## Included Shape
-
-- edit site code under `app/`
-- `.openai/hosting.json` declares optional Sites D1 and R2 bindings
-- `vite.config.ts` simulates declared bindings for local development
-- `db/schema.ts` starts intentionally empty
-- `examples/d1/` contains an optional D1 example surface
-- `drizzle.config.ts` supports local migration generation when needed
-
-## Workspace Auth Headers
-
-OpenAI workspace sites can read the current user's email from
-`oai-authenticated-user-email`.
-
-SIWC-authenticated workspace sites may also receive
-`oai-authenticated-user-full-name` when the user's SIWC profile has a non-empty
-`name` claim. The full-name value is percent-encoded UTF-8 and is accompanied by
-`oai-authenticated-user-full-name-encoding: percent-encoded-utf-8`.
-
-Treat the full name as optional and fall back to email when it is absent:
-
-```tsx
-import { headers } from "next/headers";
-
-export default async function Home() {
-  const requestHeaders = await headers();
-  const email = requestHeaders.get("oai-authenticated-user-email");
-  const encodedFullName = requestHeaders.get("oai-authenticated-user-full-name");
-  const fullName =
-    encodedFullName &&
-    requestHeaders.get("oai-authenticated-user-full-name-encoding") ===
-      "percent-encoded-utf-8"
-      ? decodeURIComponent(encodedFullName)
-      : null;
-
-  const displayName = fullName ?? email;
-  // ...
-}
-```
-
-## Optional Dispatch-Owned ChatGPT Sign-In
-
-Import the ready-to-use helpers from `app/chatgpt-auth.ts` when the site needs
-optional or required ChatGPT sign-in:
-
-- Use `getChatGPTUser()` for optional signed-in UI.
-- Use `requireChatGPTUser(returnTo)` for server-rendered pages that should send
-  anonymous visitors through Sign in with ChatGPT.
-- Use `chatGPTSignInPath(returnTo)` and `chatGPTSignOutPath(returnTo)` for
-  browser links or actions.
-- Pass a same-origin relative `returnTo` path for the destination after sign-in
-  or sign-out. The helper validates and safely encodes it.
-- Mark protected pages with `export const dynamic = "force-dynamic"` because
-  they depend on per-request identity headers.
-
-Dispatch owns `/signin-with-chatgpt`, `/signout-with-chatgpt`, `/callback`, the
-OAuth cookies, and identity header injection. Do not implement app routes for
-those reserved paths. Routes that do not import and call the helper remain
-anonymous-compatible.
-
-SIWC establishes identity only; it does not prove workspace membership. Use the
-Sites hosting platform's access policy controls for workspace-wide restrictions,
-or enforce explicit server-side membership or allowlist checks.
-
-Use SIWC for account pages, user-specific dashboards, saved records, and write
-actions tied to the current ChatGPT user. Leave public content anonymous.
-
-## Useful Commands
-
-- `npm run dev`: start local development
-- `npm run build`: verify the vinext build output
-- `npm test`: build the starter and verify its rendered loading skeleton
-- `npm run db:generate`: generate Drizzle migrations after schema changes
-
-## Learn More
-
-- [vinext Documentation](https://github.com/cloudflare/vinext)
-- [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+页面源码位于 [app/](app/)。运行 `npm run build` 可检查生产构建。
