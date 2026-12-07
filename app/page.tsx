@@ -113,6 +113,7 @@ export default function Home() {
           <p className="tagline">The final exam is over.<br />Senior year is not.</p>
           <div className="hero-actions">
             <a className="primary-action" href="#trailer"><span>▶</span> WATCH THE INTRO</a>
+            <a className="primary-action" href="https://play.unity.com/en/games/cc13c10f-ec5f-4f36-9d5b-4d74f5867364/hummingbird"><span>▶</span> PLAY ON UNITY</a>
             <a
               className="primary-action"
               href="https://play.unity.com/en/games/cc13c10f-ec5f-4f36-9d5b-4d74f5867364/hummingbird"

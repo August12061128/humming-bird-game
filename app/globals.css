@@ -99,8 +99,8 @@ h1 span { display: block; position: relative; text-shadow: 3px 0 0 rgba(239,50,3
 .title-red { color: var(--red); margin-left: 11vw; }
 .hero-cn { margin: 30px 0 0 11vw; color: rgba(255,255,255,.42); font-size: 13px; letter-spacing: 1.4em; }
 .tagline { margin: 38px 0 0; font-family: Georgia, "SimSun", serif; font-size: clamp(20px, 2vw, 31px); line-height: 1.55; letter-spacing: .08em; }
-.hero-actions { margin-top: 38px; display: flex; align-items: center; gap: 30px; }
-.primary-action { background: var(--red); padding: 15px 22px; font-weight: 700; font-size: 12px; letter-spacing: .08em; white-space: nowrap; transition: transform .2s, box-shadow .2s; }
+.hero-actions { margin-top: 38px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.primary-action { min-width: 194px; text-align: center; white-space: nowrap; background: var(--red); padding: 15px 22px; font-weight: 700; font-size: 12px; letter-spacing: .08em; white-space: nowrap; transition: transform .2s, box-shadow .2s; }
 .primary-action:hover { transform: translate(-3px,-3px); box-shadow: 6px 6px 0 var(--blue); }
 .primary-action span { margin-right: 8px; }
 .text-action { color: #aaa; font-size: 12px; letter-spacing: .12em; border-bottom: 1px solid #555; padding-bottom: 7px; }
